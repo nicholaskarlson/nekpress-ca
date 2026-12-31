@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NEKpress</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://nicholaskarlson.github.io/">
+<script>
+  // nekpress.ca forwards every address to the same path on the NEKpress site. Seen at its own
+  // github.io address (no custom domain set), this page goes to the site's home page instead,
+  // so that it never forwards to itself.
+  var home = /github\.io$/.test(location.hostname);
+  location.replace("https://nicholaskarlson.github.io" +
+    (home ? "/" : location.pathname + location.search + location.hash));
+</script>
+<meta http-equiv="refresh" content="1; url=https://nicholaskarlson.github.io/">
+<style>body{font:18px/1.6 Georgia,serif;max-width:36em;margin:4em auto;padding:0 1em;color:#22262b}a{color:#1a2a3a}</style>
+</head>
+<body>
+<p>Opening this page on the NEKpress site, at <a href="https://nicholaskarlson.github.io/">nicholaskarlson.github.io</a>.</p>
+</body>
+</html>
